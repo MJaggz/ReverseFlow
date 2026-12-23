@@ -19,6 +19,8 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
+      - name: Verify Docker is available
+        run: docker info
       - name: Run Maven tests
         working-directory: backend
         run: mvn -B test
